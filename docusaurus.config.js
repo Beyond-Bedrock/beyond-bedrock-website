@@ -116,9 +116,10 @@ export default {
         logo: { alt: 'Beyond Bedrock Logo', src: 'img/logo.svg' },
         items: [
           { label: 'Add-ons', to: '/addons' },
-          { label: 'Resource Packs', to: '/resource-packs' },
-          { label: 'Maps', to: '/maps' },
-          { label: 'Guides', to: '/guides' },
+          // Temporarily hidden until content is published to avoid "Under Construction" rejection
+          // { label: 'Resource Packs', to: '/resource-packs' },
+          // { label: 'Maps', to: '/maps' },
+          // { label: 'Guides', to: '/guides' },
         ]
       },
       footer: {

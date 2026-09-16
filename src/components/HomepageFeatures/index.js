@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
-const categoryCards = [
+const featureCards = [
   {
     emoji: '🧩',
     title: 'Add-ons',
@@ -11,26 +11,26 @@ const categoryCards = [
     to: '/addons',
   },
   {
-    emoji: '🎨',
-    title: 'Resource Packs',
-    description: 'Change the look and feel of your Minecraft world',
-    to: '/resource-packs',
+    emoji: 'ℹ️',
+    title: 'About Us',
+    description: 'Learn about our team, mission, and creation standards',
+    to: '/about',
   },
   {
-    emoji: '🗺️',
-    title: 'Maps',
-    description: 'Explore custom adventures and challenges',
-    to: '/maps',
+    emoji: '💬',
+    title: 'Discord Community',
+    description: 'Connect with creators, ask questions, and share feedback',
+    to: 'https://discord.gg/fmTdYDv6hh',
   },
   {
-    emoji: '📚',
-    title: 'Guides',
-    description: 'Learn how to create and use Bedrock content',
-    to: '/guides',
+    emoji: '📬',
+    title: 'Get In Touch',
+    description: 'Contact our team for questions, suggestions, or reports',
+    to: '/contact',
   },
 ];
 
-function CategoryCard({ emoji, title, description, to }) {
+function FeatureCard({ emoji, title, description, to }) {
   return (
     <Link className={styles.categoryCard} to={to}>
       <div className={styles.categoryCardTop}>
@@ -54,12 +54,12 @@ export default function HomepageFeatures() {
       <div className="container">
         <div className={styles.section}>
           <Heading as="h2" className={styles.sectionTitle}>
-            Browse by Category
+            Explore Beyond Bedrock
           </Heading>
 
           <div className={styles.categoryGrid}>
-            {categoryCards.map((card) => (
-              <CategoryCard key={card.to} {...card} />
+            {featureCards.map((card) => (
+              <FeatureCard key={card.to} {...card} />
             ))}
           </div>
         </div>

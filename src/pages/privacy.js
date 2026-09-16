@@ -43,9 +43,7 @@ export default function Privacy() {
                 interact with our site
               </li>
               <li>
-                <strong>Advertising Cookies:</strong> Used by Google AdSense to
-                serve personalized advertisements based on your browsing history
-                and interests
+                <strong>Advertising Cookies:</strong> We use Google AdSense and third-party advertising partners to serve ads on our website. These cookies enable Google and its partners to serve personalized advertisements based on your prior visits to our site and other websites across the Internet.
               </li>
             </ul>
           </li>
@@ -69,16 +67,34 @@ export default function Privacy() {
           <li>To protect our rights, privacy, safety, or property</li>
         </ul>
 
-        <Heading as="h2">Third-Party Services</Heading>
-        <p>We use several third-party services that may collect and process your data:</p>
+        <Heading as="h2">Third-Party Services & Advertising</Heading>
+        <p>We work with third-party service providers to display advertisements and understand website performance:</p>
         <ul>
-          <li><strong>Google AdSense:</strong> For displaying advertisements on our website. Google may use cookies to serve ads based on your prior visits to this website or other websites</li>
-          <li><strong>Analytics Services:</strong> To understand how users interact with our platform</li>
+          <li>
+            <strong>Google AdSense & DoubleClick:</strong>
+            <p>
+              Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of advertising cookies enables it and its partners to serve advertisements to our users based on their visit to our site and/or other sites on the Internet.
+            </p>
+            <p>
+              Users may opt out of personalized advertising at any time by visiting{' '}
+              <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+                Google Ads Settings
+              </a>.
+              Alternatively, you can opt out of a third-party vendor's use of cookies for personalized advertising by visiting{' '}
+              <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">
+                www.aboutads.info
+              </a>.
+            </p>
+          </li>
+          <li>
+            <strong>Analytics Services:</strong> To understand how visitors engage with our platform and improve user experience.
+          </li>
         </ul>
         <p>
-          These services have their own privacy policies, and we encourage you to
-          review them. We are not responsible for the practices of third-party
-          services.
+          These third-party vendors and ad networks have their own privacy policies governing data handling. For more details on how Google uses data when you use our partners' sites or apps, please visit{' '}
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+            How Google uses information from sites or apps that use our services
+          </a>.
         </p>
 
         <Heading as="h2">Data Security and Retention</Heading>
