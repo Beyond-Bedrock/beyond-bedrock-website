@@ -66,6 +66,12 @@ export default {
       },
       innerHTML: 'window.ezstandalone = window.ezstandalone || {}; ezstandalone.cmd = ezstandalone.cmd || [];',
     },
+    {
+      tagName: 'script',
+      attributes: {
+        src: '//ezoicanalytics.com/analytics.js',
+      },
+    },
   ],
 
   trailingSlash: false,
