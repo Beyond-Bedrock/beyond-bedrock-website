@@ -20,8 +20,8 @@ if (ExecutionEnvironment.canUseDOM) {
 // Trigger again on client-side route transitions (SPA navigation)
 export function onRouteDidUpdate({ location, previousLocation }) {
   if (ExecutionEnvironment.canUseDOM) {
-    if (previousLocation && location.pathname !== previousLocation.pathname) {
-      triggerShowAds();
+      if (previousLocation && location.pathname !== previousLocation.pathname) {
+        triggerShowAds();
+      }
     }
   }
-}
