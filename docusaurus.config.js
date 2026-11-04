@@ -33,11 +33,38 @@ export default {
     locales: ['en'],
   },
 
-  scripts: [
+  clientModules: [
+    './src/clientModules/ezoic.js',
+  ],
+
+  headTags: [
     {
-      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7865973621978452',
-      async: true,
-      crossorigin: 'anonymous',
+      tagName: 'script',
+      attributes: {
+        'data-cfasync': 'false',
+        src: 'https://cmp.gatekeeperconsent.com/min.js',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {
+        'data-cfasync': 'false',
+        src: 'https://the.gatekeeperconsent.com/cmp.min.js',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {
+        async: 'true',
+        src: '//www.ezojs.com/ezoic/sa.min.js',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {
+        type: 'text/javascript',
+      },
+      innerHTML: 'window.ezstandalone = window.ezstandalone || {}; ezstandalone.cmd = ezstandalone.cmd || [];',
     },
   ],
 
@@ -100,10 +127,6 @@ export default {
           content: production
             ? 'index, follow'
             : 'noindex, nofollow',
-        },
-        {
-          name: 'google-adsense-account',
-          content: 'ca-pub-7865973621978452',
         },
       ],
       colorMode: {

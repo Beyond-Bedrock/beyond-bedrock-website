@@ -10,7 +10,7 @@ export default function Privacy() {
       <main className="container margin-vert--lg">
         <Heading as="h1">Privacy Policy</Heading>
 
-        <p>Last updated: September 6, 2026</p>
+        <p>Last updated: November 4, 2026</p>
         <p>
           At Beyond Bedrock, we take your privacy seriously. This Privacy Policy
           explains how we collect, use, disclose, and safeguard your information
@@ -43,7 +43,7 @@ export default function Privacy() {
                 interact with our site
               </li>
               <li>
-                <strong>Advertising Cookies:</strong> We use Google AdSense and third-party advertising partners to serve ads on our website. These cookies enable Google and its partners to serve personalized advertisements based on your prior visits to our site and other websites across the Internet.
+                <strong>Advertising Cookies:</strong> We use Ezoic and third-party advertising partners to serve ads and optimize content on our website. These cookies enable our partners to personalize advertisements and evaluate site performance based on your visits to our site and other websites across the Internet.
               </li>
             </ul>
           </li>
@@ -71,18 +71,24 @@ export default function Privacy() {
         <p>We work with third-party service providers to display advertisements and understand website performance:</p>
         <ul>
           <li>
-            <strong>Google AdSense & DoubleClick:</strong>
+            <strong>Ezoic & Advertising Partners:</strong>
             <p>
-              Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of advertising cookies enables it and its partners to serve advertisements to our users based on their visit to our site and/or other sites on the Internet.
+              We partner with Ezoic Inc. to provide personalization and advertising services on this website. Ezoic uses cookies and tracking technologies to optimize ad performance, manage consent preferences, and analyze user engagement.
             </p>
             <p>
-              Users may opt out of personalized advertising at any time by visiting{' '}
-              <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
-                Google Ads Settings
+              You can review Ezoic's Privacy Policy and find details on how Ezoic processes data at{' '}
+              <a href="https://www.ezoic.com/privacy-policy/" target="_blank" rel="noopener noreferrer">
+                Ezoic Privacy Policy
               </a>.
-              Alternatively, you can opt out of a third-party vendor's use of cookies for personalized advertising by visiting{' '}
+            </p>
+            <p>
+              You can opt out of personalized advertising at any time by visiting{' '}
               <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">
                 www.aboutads.info
+              </a>{' '}
+              or{' '}
+              <a href="https://youronlinechoices.eu/" target="_blank" rel="noopener noreferrer">
+                Your Online Choices (EU)
               </a>.
             </p>
           </li>
@@ -91,10 +97,7 @@ export default function Privacy() {
           </li>
         </ul>
         <p>
-          These third-party vendors and ad networks have their own privacy policies governing data handling. For more details on how Google uses data when you use our partners' sites or apps, please visit{' '}
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
-            How Google uses information from sites or apps that use our services
-          </a>.
+          These third-party vendors and ad networks have their own privacy policies governing data handling.
         </p>
 
         <Heading as="h2">Data Security and Retention</Heading>
@@ -173,7 +176,7 @@ export default function Privacy() {
           your privacy rights, please contact us at: contact@beyondbedrock.org.
         </p>
 
-        <p>Last Updated: September 6, 2026</p>
+        <p>Last Updated: November 4, 2026</p>
       </main>
     </Layout>
   );
